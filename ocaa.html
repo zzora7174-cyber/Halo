@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Selamat Ulang Tahun, Ocaaa</title>
+<meta name="claude:search" content="Kartu ucapan ulang tahun digital untuk Ocaaa. Langit malam dengan aurora dan bulan, kue dengan lilin yang bisa ditiup, kembang api, lentera melayang, musik kotak musik, lalu surat ucapan dari teman.">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --night:#0b0c2a; --violet:#2a1c57; --gold:#f6d98b; --rose:#f2a9b8; --paper:#fff4e0; --ink:#2b2140; --plum:#5a2a64;
+  --serif:'Fraunces',Georgia,'Times New Roman',serif; --sans:'Plus Jakarta Sans',system-ui,-apple-system,sans-serif; --script:'Dancing Script','Brush Script MT',cursive;
+  color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{height:100%;scroll-padding-top:env(safe-area-inset-top,0px);-webkit-text-size-adjust:100%}
+body{margin:0;min-height:100%;background:linear-gradient(180deg,#07081f 0%,var(--night) 45%,#3a2068 100%);color:var(--paper);font-family:var(--sans);font-size:16px;line-height:1.65;letter-spacing:.005em;overflow-x:hidden;-webkit-font-smoothing:antialiased;padding-bottom:env(safe-area-inset-bottom,0px)}
+.aurora{position:fixed;left:-20%;width:140%;height:55vh;filter:blur(60px);opacity:.55;z-index:0;pointer-events:none;animation:drift 18s ease-in-out infinite alternate}
+.a1{top:-10vh;background:radial-gradient(50% 60% at 30% 50%,#5b3fd1,transparent 70%),radial-gradient(40% 50% at 75% 40%,#e0689a,transparent 70%)}
+.a2{top:10vh;opacity:.32;background:radial-gradient(45% 50% at 60% 50%,#3fc1c9,transparent 70%);animation-duration:24s;animation-direction:alternate-reverse}
+@keyframes drift{from{transform:translateX(-6%) skewY(-3deg)}to{transform:translateX(6%) skewY(3deg)}}
+.moon{position:fixed;top:calc(env(safe-area-inset-top,0px) + 54px);right:8vw;width:74px;height:74px;border-radius:50%;z-index:0;background:radial-gradient(circle at 35% 35%,#fffbe8,#f6d98b 70%);box-shadow:0 0 50px 14px rgba(246,217,139,.35);pointer-events:none}
+#sky{position:fixed;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
+main{position:relative;z-index:2;max-width:500px;margin:0 auto;padding:32px 22px 40px;min-height:100vh;display:flex;flex-direction:column;justify-content:center;text-align:center}
+h1,h2{font-family:var(--serif);font-weight:600;line-height:1.12;margin:0;letter-spacing:-.01em;text-wrap:balance}
+h1{font-size:clamp(2rem,8.5vw,2.9rem);background:linear-gradient(180deg,#fffaf0 10%,var(--gold) 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 22px rgba(246,217,139,.4))}
+#cover h1{font-size:clamp(3.6rem,19vw,5.6rem);font-weight:700;margin-top:8px;letter-spacing:-.025em}
+.lead{opacity:.9;margin:14px auto 0;max-width:32ch;font-size:1.06rem;text-wrap:balance}
+#cover .lead:first-child{font-family:var(--serif);font-style:italic;font-weight:400;font-size:1.12rem;color:var(--gold);opacity:.95}
+.hidden{display:none!important}
+.btn{font:inherit;font-weight:700;font-size:1rem;letter-spacing:.02em;cursor:pointer;border:0;border-radius:999px;padding:16px 34px;background:linear-gradient(135deg,#f6d98b,#f2a9b8);color:var(--ink);margin-top:26px;box-shadow:0 10px 32px rgba(246,217,139,.32),inset 0 1px 0 rgba(255,255,255,.6);transition:transform .15s,box-shadow .2s}
+.btn:hover{box-shadow:0 12px 38px rgba(246,217,139,.5),inset 0 1px 0 rgba(255,255,255,.6)}
+.btn:active{transform:scale(.95)}
+.btn.ghost{background:rgba(246,217,139,.06);color:var(--gold);border:1px solid rgba(246,217,139,.7);box-shadow:none}
+.btn:focus-visible,#mute:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.hint{font-size:.88rem;opacity:.7;margin-top:16px;font-style:italic;font-family:var(--serif)}
+.big23{font-family:var(--serif);font-weight:700;font-size:7rem;line-height:1;margin:6px 0 0;background:linear-gradient(180deg,#fff4e0,#f2a9b8);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 24px rgba(242,169,184,.5))}
+#cake{width:min(310px,80vw);margin:20px auto 0;display:block;overflow:visible;cursor:pointer;filter:drop-shadow(0 18px 24px rgba(0,0,0,.35))}
+.flame{transform-box:fill-box;transform-origin:50% 100%;animation:flicker 1s ease-in-out infinite alternate}
+.f2{animation-delay:-.4s}
+.glow{animation:pulse 2s ease-in-out infinite alternate}
+@keyframes flicker{from{transform:scale(1,1) rotate(-4deg)}to{transform:scale(.85,1.15) rotate(4deg)}}
+@keyframes pulse{from{opacity:.5}to{opacity:1}}
+.out .flame,.out .glow{display:none}
+.smoke{opacity:0}
+.out .smoke{animation:smoke 2.6s ease-out forwards}
+@keyframes smoke{0%{opacity:.85;transform:translateY(0)}100%{opacity:0;transform:translateY(-70px)}}
+#letter{margin-top:20px;position:relative;background:radial-gradient(120% 80% at 50% 0%,#fffaf0,var(--paper) 60%,#f7e6c4);color:var(--ink);border-radius:8px 30px 30px 30px;padding:30px 22px 22px;text-align:left;box-shadow:0 24px 70px rgba(0,0,0,.5);border:3px double #d9b66a;animation:rise 1.5s cubic-bezier(.2,.8,.2,1) both}
+#letter::before{content:"";position:absolute;inset:6px;border:1px solid rgba(217,182,106,.45);border-radius:4px 24px 24px 24px;pointer-events:none}
+#letter h2{font-family:var(--script);font-weight:700;font-size:clamp(1.8rem,5.2svh,2.2rem);line-height:1.05;color:var(--plum);letter-spacing:0}
+#letter .age{margin:4px 0 14px;color:#8a6a96;font-family:var(--serif);font-style:italic;font-size:.82rem;line-height:1.4;display:flex;align-items:center;gap:12px}
+#letter .age::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,#d9b66a,transparent)}
+#letter p{margin:0 0 10px;max-width:60ch;font-size:clamp(.84rem,2.15svh,.96rem);line-height:1.6;text-wrap:pretty;hyphens:manual;opacity:0;animation:fade 1.2s ease forwards}
+#letter p:nth-of-type(2){animation-delay:.9s;font-family:var(--serif);font-weight:600;font-size:clamp(1rem,2.7svh,1.15rem);line-height:1.3;color:var(--plum)}
+#letter p:nth-of-type(3){animation-delay:1.8s}#letter p:nth-of-type(4){animation-delay:2.7s}
+#letter .sign{font-family:var(--script);font-weight:700;color:var(--plum);font-size:1.4rem;line-height:1.2;margin:14px 0 0;text-align:right;animation-delay:3.7s}
+.seal{position:absolute;top:-16px;right:20px;width:38px;height:38px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f29aae,#b8364f);box-shadow:0 4px 10px rgba(0,0,0,.35),inset 0 0 0 3px rgba(255,255,255,.15);display:grid;place-items:center;font-size:17px;color:#fff4e0}
+.nb{white-space:nowrap}
+.out #cake{width:min(130px,22svh);margin-top:8px}
+.out .lead{display:none}
+.out h1{font-size:clamp(1.6rem,7vw,2.2rem)}
+@keyframes rise{from{opacity:0;transform:translateY(50px) rotate(-2deg)}to{opacity:1;transform:none}}
+@keyframes fade{to{opacity:1}}
+.row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+#mute{position:fixed;z-index:5;top:calc(env(safe-area-inset-top,0px) + 12px);left:12px;font:inherit;font-size:.82rem;font-weight:600;color:var(--gold);background:rgba(13,15,46,.6);border:1px solid rgba(246,217,139,.5);border-radius:999px;padding:8px 14px;cursor:pointer;backdrop-filter:blur(6px)}
+@media (prefers-reduced-motion:reduce){.aurora,.flame,.glow,#letter,#letter p{animation:none}#letter p{opacity:1}}
+</style>
+</head>
+<body>
+
+<div class="aurora a1"></div><div class="aurora a2"></div><div class="moon"></div>
+<canvas id="sky" aria-hidden="true"></canvas>
+<button id="mute" class="hidden" aria-pressed="false">Musik: hidup</button>
+
+<main>
+  <section id="cover">
+    <p class="lead" style="margin-top:0">Ada kejutan kecil dari langit malam untuk</p>
+    <h1>Ocaaa</h1>
+    <p class="big23" aria-hidden="true">…</p>
+    <button class="btn" id="open">Buka kejutan</button>
+    <p class="hint">Nyalakan suara, ada musik di dalamnya.</p>
+  </section>
+
+  <section id="scene" class="hidden">
+    <h1 id="title">Buat satu permintaan</h1>
+    <p class="lead" id="lead">Pejamkan mata, bisikkan harapanmu, lalu tap kue untuk meniup lilinnya.</p>
+    <svg id="cake" viewBox="0 0 300 290" role="img" aria-label="Kue ulang tahun dengan dua lilin menyala">
+      <defs>
+        <radialGradient id="g" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#f6d98b" stop-opacity=".95"/><stop offset="1" stop-color="#f6d98b" stop-opacity="0"/></radialGradient>
+        <linearGradient id="fl" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#f08a4b"/><stop offset="1" stop-color="#fff0b8"/></linearGradient>
+        <linearGradient id="t1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7b9c6"/><stop offset="1" stop-color="#e98aa3"/></linearGradient>
+        <linearGradient id="t2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d7bdf7"/><stop offset="1" stop-color="#b393ea"/></linearGradient>
+      </defs>
+      <g class="glow"><circle cx="124" cy="78" r="58" fill="url(#g)"/><circle cx="176" cy="78" r="58" fill="url(#g)"/></g>
+      <ellipse cx="150" cy="274" rx="136" ry="12" fill="#e9d6ff" opacity=".9"/>
+      <rect x="28" y="196" width="244" height="76" rx="16" fill="url(#t1)"/>
+      <path d="M28 214c15 16 30-8 46 6s30-10 46 4 30-10 46 4 30-10 46 4 30-10 36 0v-34H28z" fill="#fff4e0"/>
+      <rect x="62" y="146" width="176" height="54" rx="14" fill="url(#t2)"/>
+      <path d="M62 164c13 13 24-6 35 4s24-8 35 2 24-8 35 2 24-8 35 4 20-6 1 0v-24H62z" fill="#fff4e0"/>
+      <g fill="#f6d98b"><circle cx="60" cy="236" r="4"/><circle cx="104" cy="250" r="4"/><circle cx="150" cy="238" r="4"/><circle cx="198" cy="252" r="4"/><circle cx="240" cy="238" r="4"/></g>
+      <g fill="#e0476b"><circle cx="86" cy="186" r="6"/><circle cx="214" cy="186" r="6"/></g>
+      <rect x="108" y="98" width="32" height="50" rx="8" fill="#f6d98b"/>
+      <rect x="160" y="98" width="32" height="50" rx="8" fill="#f2a9b8"/>
+      <text x="124" y="136" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-weight="700" font-size="34" fill="#2b2140">…</text>
+      <text x="176" y="136" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-weight="700" font-size="34" fill="#2b2140">…</text>
+      <path class="flame" d="M124 68c11 13 11 23 0 29-11-6-11-16 0-29z" fill="url(#fl)"/>
+      <path class="flame f2" d="M176 68c11 13 11 23 0 29-11-6-11-16 0-29z" fill="url(#fl)"/>
+      <path class="smoke" d="M124 90c-8-14 8-22 0-36M176 90c-8-14 8-22 0-36" fill="none" stroke="#e9d6ff" stroke-width="4" stroke-linecap="round"/>
+    </svg>
+
+    <article id="letter" class="hidden" aria-live="polite">
+      <div class="seal" aria-hidden="true">♥</div>
+      <h2>Untuk Ocaaa</h2>
+      <p class="age" style="opacity:1;animation:none">Umur kesekian dimulai malam ini</p>
+      <p>Selamat ulang tahun yang <span class="nb">ke-sekian</span>, Ocaaa!</p>
+      <p>Terima kasih sudah jadi teman yang membuat <span class="nb">hari-hari</span> terasa lebih ringan dan lebih seru.</p>
+      <p>Semoga di umur barumu ini kamu selalu sehat, bahagia, dan dikelilingi <span class="nb">orang-orang</span> baik. Semoga <span class="nb">mimpi-mimpimu</span> menyala satu per satu, seperti <span class="nb">lentera-lentera</span> tadi.</p>
+      <p class="sign">Dengan sayang, temanmu</p>
+    </article>
+    <div class="row hidden" id="again">
+      <button class="btn ghost" id="relight">Nyalakan lagi lilinnya</button>
+    </div>
+  </section>
+</main>
+
+<script>
+(function(){
+  var $=function(i){return document.getElementById(i)};
+  var cv=$('sky'),cx=cv.getContext('2d'),W,H,DPR=Math.min(window.devicePixelRatio||1,2);
+  var calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var stars=[],lanterns=[],parts=[],shoot=null,spawning=0;
+  function size(){W=innerWidth;H=innerHeight;cv.width=W*DPR;cv.height=H*DPR;cx.setTransform(DPR,0,0,DPR,0,0);
+    stars=[];var n=Math.round(W*H/4800);
+    for(var i=0;i<n;i++)stars.push({x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.3+.3,p:Math.random()*6.28,s:Math.random()*.02+.006});}
+  addEventListener('resize',size);size();
+
+  function addLantern(){var c=Math.random()<.5?'246,217,139':'242,169,184';
+    lanterns.push({x:Math.random()*W,y:H+50,w:20+Math.random()*18,v:.5+Math.random()*.9,ph:Math.random()*6.28,c:c});}
+  function burst(x,y){var cols=['246,217,139','242,169,184','190,160,255','140,230,235'],c=cols[Math.floor(Math.random()*cols.length)];
+    var n=calm?18:54;for(var i=0;i<n;i++){var a=Math.PI*2*i/n,s=1.6+Math.random()*2.6;
+      parts.push({x:x,y:y,vx:Math.cos(a)*s,vy:Math.sin(a)*s,l:1,c:c});}}
+  function frame(t){
+    cx.globalCompositeOperation='source-over';cx.clearRect(0,0,W,H);
+    for(var i=0;i<stars.length;i++){var s=stars[i];var a=calm?.7:.3+.7*Math.abs(Math.sin(t*s.s*.1+s.p));
+      cx.fillStyle='rgba(255,244,224,'+a+')';cx.beginPath();cx.arc(s.x,s.y,s.r,0,6.28);cx.fill();}
+    if(!calm&&!shoot&&Math.random()<.004)shoot={x:Math.random()*W*.8+W*.2,y:Math.random()*H*.35,l:1};
+    if(shoot){cx.strokeStyle='rgba(255,244,224,'+shoot.l+')';cx.lineWidth=1.6;cx.beginPath();cx.moveTo(shoot.x,shoot.y);cx.lineTo(shoot.x+70*shoot.l,shoot.y-35*shoot.l);cx.stroke();
+      shoot.x-=9;shoot.y+=4.5;shoot.l-=.025;if(shoot.l<=0)shoot=null;}
+    if(spawning>0&&Math.random()<.07){addLantern();spawning--;}
+    for(var j=lanterns.length-1;j>=0;j--){var l=lanterns[j];l.y-=l.v;var x=l.x+Math.sin(t*.001+l.ph)*14;
+      if(l.y<-90){lanterns.splice(j,1);continue;}
+      var h=l.w*1.25,g=cx.createRadialGradient(x,l.y,2,x,l.y,l.w*2.4);
+      g.addColorStop(0,'rgba('+l.c+',.55)');g.addColorStop(1,'rgba('+l.c+',0)');
+      cx.fillStyle=g;cx.beginPath();cx.arc(x,l.y,l.w*2.4,0,6.28);cx.fill();
+      cx.fillStyle='rgba('+l.c+',.95)';cx.beginPath();cx.moveTo(x-l.w/2,l.y-h/2);cx.lineTo(x+l.w/2,l.y-h/2);
+      cx.lineTo(x+l.w/2.6,l.y+h/2);cx.lineTo(x-l.w/2.6,l.y+h/2);cx.closePath();cx.fill();
+      cx.fillStyle='rgba(255,255,255,.5)';cx.fillRect(x-l.w/5,l.y-h/2+3,l.w/2.5,h-6);}
+    cx.globalCompositeOperation='lighter';
+    for(var k=parts.length-1;k>=0;k--){var p=parts[k];p.x+=p.vx;p.y+=p.vy;p.vy+=.035;p.vx*=.985;p.l-=.012;
+      if(p.l<=0){parts.splice(k,1);continue;}
+      cx.fillStyle='rgba('+p.c+','+p.l+')';cx.beginPath();cx.arc(p.x,p.y,2.1*p.l+.4,0,6.28);cx.fill();}
+    requestAnimationFrame(frame);}
+  requestAnimationFrame(frame);
+
+  /* musik kotak musik: Happy Birthday, disintesis dengan Web Audio */
+  var ac,master,muted=false,loopT,BEAT=.62;
+  var N={C3:130.81,G2:98,D3:146.83,G3:196,F2:87.31,F3:174.61,C4:261.63,G4:392,A4:440,B4:493.88,C5:523.25,D5:587.33,E5:659.25,F5:698.46,G5:783.99};
+  var MEL=[['G4',.75],['G4',.25],['A4',1],['G4',1],['C5',1],['B4',2],
+           ['G4',.75],['G4',.25],['A4',1],['G4',1],['D5',1],['C5',2],
+           ['G4',.75],['G4',.25],['G5',1],['E5',1],['C5',1],['B4',1],['A4',1],
+           ['F5',.75],['F5',.25],['E5',1],['C5',1],['D5',1],['C5',2]];
+  var CH={C:['C3','G3','C4'],G:['G2','D3','G3'],F:['F2','C3','F3']};
+  var BARS=['C','G','G','C','C','F','F','C'];
+  function pluck(f,t,d,v){
+    var o=ac.createOscillator(),o2=ac.createOscillator(),g=ac.createGain();
+    o.type='sine';o.frequency.value=f;o2.type='triangle';o2.frequency.value=f*4;
+    var g2=ac.createGain();g2.gain.value=.12;o2.connect(g2);g2.connect(g);o.connect(g);
+    g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v,t+.008);g.gain.exponentialRampToValueAtTime(.0008,t+d);
+    g.connect(master);g.connect(dly);o.start(t);o2.start(t);o.stop(t+d+.05);o2.stop(t+d+.05);}
+  var dly;
+  function song(t0){
+    var t=t0;MEL.forEach(function(m){pluck(N[m[0]],t,1.6,.2);t+=m[1]*BEAT;});
+    BARS.forEach(function(b,i){CH[b].forEach(function(n,j){pluck(N[n],t0+(i*3+j)*BEAT,1.4,.09);});});
+    return 24*BEAT;}
+  function loop(t0){var len=song(t0);loopT=setTimeout(function(){loop(ac.currentTime+.1)},(len+1.4)*1000-100);}
+  function startMusic(){
+    try{ac=new (window.AudioContext||window.webkitAudioContext)();}catch(e){return false;}
+    master=ac.createGain();master.gain.value=.9;master.connect(ac.destination);
+    dly=ac.createGain();dly.gain.value=.35;var d=ac.createDelay();d.delayTime.value=.3;var fb=ac.createGain();fb.gain.value=.4;
+    var lp=ac.createBiquadFilter();lp.type='lowpass';lp.frequency.value=3000;
+    dly.connect(d);d.connect(lp);lp.connect(fb);fb.connect(d);lp.connect(master);
+    ac.resume();loop(ac.currentTime+.2);return true;}
+  $('mute').onclick=function(){if(!ac)return;muted=!muted;master.gain.setTargetAtTime(muted?0:.9,ac.currentTime,.05);
+    this.textContent='Musik: '+(muted?'mati':'hidup');this.setAttribute('aria-pressed',muted);};
+
+  $('open').onclick=function(){
+    if(startMusic())$('mute').classList.remove('hidden');
+    $('cover').classList.add('hidden');$('scene').classList.remove('hidden');scrollTo(0,0);};
+  var blown=false;
+  function blow(){
+    if(blown)return;blown=true;
+    $('scene').classList.add('out');
+    $('cake').setAttribute('aria-label','Kue ulang tahun, lilin sudah padam');
+    $('title').textContent='Selamat ulang tahun, Ocaaa!';
+    $('lead').textContent='Semoga permintaanmu didengar langit.';
+    spawning=calm?10:44;
+    for(var i=0;i<7;i++)(function(i){setTimeout(function(){burst(W*(.15+Math.random()*.7),H*(.12+Math.random()*.4));},300+i*520);})(i);
+    setTimeout(function(){$('letter').classList.remove('hidden');$('again').classList.remove('hidden');
+      $('letter').scrollIntoView({behavior:calm?'auto':'smooth',block:'center'});},2200);}
+  $('cake').onclick=blow;
+  $('relight').onclick=function(){blown=false;$('scene').classList.remove('out');$('letter').classList.add('hidden');$('again').classList.add('hidden');
+    $('title').textContent='Buat satu permintaan';$('lead').textContent='Pejamkan mata, bisikkan harapanmu, lalu tap kue untuk meniup lilinnya.';
+    $('cake').setAttribute('aria-label','Kue ulang tahun dengan dua lilin menyala');scrollTo(0,0);};
+})();
+</script>
+
+</body>
+  </html>
